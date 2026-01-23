@@ -1,6 +1,6 @@
 My Laravel Portfolio 
 ## Student Information 
-- **Name:** [Your Full Name] 
+- **Name:** Andre Louie B. Dulay
 - **Course:** Bachelor of Science in Information Technology - **University:** [Your University Name] 
 ## Project Description 
 This is my first Laravel application created for Activity 1. It's a personal  portfolio website that demonstrates my understanding of Laravel fundamentals  including routing, views, and Blade templates. 
