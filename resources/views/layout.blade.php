@@ -11,18 +11,21 @@
             padding: 0;
             box-sizing: border-box;
         }
-
+            
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             line-height: 1.6;
-            background: #f4f4f4;
+            background: #333333;
         }
 
         nav {
-            background: #333;
-            color: white;
+            background-color: #383838; 
+            color: #333;               
             padding: 1rem 2rem;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
         }
+
+
 
         nav ul {
             list-style: none;
@@ -37,30 +40,34 @@
         }
 
         nav a:hover {
-            color: #3498db;
+            color: #006420;
+            transition: all 0.2s ease-in-out;
+
         }
 
         .container {
-            max-width: 1200px;
-            margin: 2rem auto;
-            padding: 2rem;
-            background: white;
-            border-radius: 8px;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            max-width: 800px;                   
+            margin: 3rem auto;                    
+            padding: 2rem;                       
+            background-color: #ffffff;           
+            border-radius: 12px;                 
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1); 
         }
 
+
         h1 {
-            color: #333;
+            color: #white;
             margin-bottom: 1rem;
         }
 
         footer {
             text-align: center;
             padding: 2rem;
-            background: #333;
+            background: #383838;
             color: white;
             margin-top: 2rem;
         }
+
     </style>
 </head>
 
